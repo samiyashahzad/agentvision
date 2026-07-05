@@ -35,7 +35,7 @@ pitch.
    - Install the publisher CLI: `brew install mcp-publisher` or download
      from github.com/modelcontextprotocol/registry releases.
    - In the repo root: `mcp-publisher init` → edits `server.json`
-     (name `io.github.<user>/agentvision`, our stdio command + HTTP variant).
+     (name `io.github.oxbshw/agentvision`, our stdio command + HTTP variant).
    - `mcp-publisher login github` then `mcp-publisher publish`.
 2. **Directories** (submit the GitHub URL + one-liner + the GIF):
    - github.com/modelcontextprotocol/servers (community list PR)
@@ -44,4 +44,4 @@ pitch.
    - PulseMCP (pulsemcp.com/submit)
 3. **Claude Code plugin marketplace**: the `adapters/claude-skill/`
    directory already carries `.claude-plugin/plugin.json`; publish the repo
-   and users install via `/plugin marketplace add <user>/agentvision`.
+   and users install via `/plugin marketplace add oxbshw/agentvision`.

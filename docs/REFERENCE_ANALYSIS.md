@@ -1,11 +1,11 @@
-# Reference Analysis: claude-video (`/watch` skill)
+# Design notes: prior art — claude-video (`/watch` skill)
 
-Analyzed from a read-only copy at `a local read-only copy`
-(upstream: `bradautomates/claude-video`, skill version 0.2.0).
+Notes from a code read of [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
+(skill version 0.2.0), the project that first gave Claude a video input.
 
 AgentVision is a ground-up rebuild of the same concept — "give an agent a
-video input" — designed to surpass the reference on every axis while keeping
-its proven ideas. This document records exactly how the reference works and
+video input" — designed to surpass the prior art on every axis while keeping
+its proven ideas. This document records exactly how claude-video works and
 what we keep, replace, and why.
 
 ---

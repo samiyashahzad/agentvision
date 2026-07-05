@@ -25,15 +25,17 @@ sessions, across videos.
 **3/**
 Built local-first: the video never leaves your machine, transcription runs
 offline by default, and the vision layer is one config away from fully-local
-Ollama. Arabic (and non-Latin scripts generally) are first-class: original-
-language captions, Arabic OCR, Arabic search.
+Ollama. And it works in your language — a test-gated i18n matrix across
+Arabic, Chinese, Japanese, Korean, Russian, Hindi, Spanish, French:
+script-aware OCR, CJK/diacritic-aware search, cross-lingual ask (English
+question, Arabic video — still lands on the right moment).
 
 **4/**
 One engine, four doors: MCP (stdio + HTTP), CLI, REST + OpenAPI, Python.
 `agentvision setup` writes the MCP config into every agent on your machine.
 From install to your agent watching video: ~2 minutes.
 
-github.com/<user>/agentvision
+github.com/oxbshw/agentvision
 
 ## Reddit (r/LocalLLaMA or r/ClaudeAI) — title options
 
