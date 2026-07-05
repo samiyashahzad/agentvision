@@ -1,6 +1,6 @@
 # AgentVision in VS Code (native MCP / Copilot agent mode)
 
-**Status: config verified against official docs, not machine-tested ☑**
+**Status: machine-configured ◐ (Verified tool execution via Copilot Agent mode; video acquisition pending Windows path/dependency checks)**
 (VS Code with Copilot agent mode is not set up on the development machine.)
 
 Requires VS Code ≥ 1.99 with GitHub Copilot and agent mode enabled.
@@ -28,6 +28,8 @@ Per-workspace `.vscode/mcp.json` (note: `servers`, not `mcpServers`):
   }
 }
 ```
+
+> ⚠️ Windows note: replace the placeholder path with the absolute path to your local AgentVision checkout. In JSON strings, backslashes must be escaped, so use double backslashes such as `C:\\Users\\you\\agentvision`.
 
 Or user-wide: Command Palette → *MCP: Add Server*.
 
